@@ -1,0 +1,36 @@
+name: collect
+on:
+  workflow_dispatch:
+    inputs:
+      duration_min:
+        description: "Minutes to run before handing over to the next run"
+        default: "345"
+      chain:
+        description: "Start the next run when done (true/false)"
+        default: "true"
+  schedule:
+    - cron: "17 * * * *"   # backup in case the chain breaks
+permissions:
+  contents: write
+  actions: write
+concurrency:
+  group: collect
+  cancel-in-progress: false
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    steps:
+      - uses: actions/checkout@v4
+      - name: Collect
+        env:
+          DURATION_MIN: ${{ inputs.duration_min || '345' }}
+        run: |
+          git config user.name "istanbul-collector"
+          git config user.email "actions@users.noreply.github.com"
+          python3 scripts/collect.py
+      - name: Start next run
+        if: always() && (inputs.chain || 'true') == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run collect.yml --repo "$GITHUB_REPOSITORY" --ref main
