@@ -1,7 +1,9 @@
 {
- "last_poll_utc": "2026-12-26T13:07:32.318762+00:00",
- "polls_this_run": 21,
+ "last_poll_utc": "2026-12-26T13:29:11.428871+00:00",
+ "polls_this_run": 31,
  "run_started_utc": "2026-12-26T12:24:58.814567+00:00",
  "stations": 8,
- "recent_errors": []
+ "recent_errors": [
+  "2026-12-26T13:20:14.478743+00:00 mgm 17060: <urlopen error _ssl.c:1063: The handshake operation timed out>"
+ ]
 }
