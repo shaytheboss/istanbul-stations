@@ -1,9 +1,17 @@
 {
- "last_poll_utc": "2026-12-26T15:37:15.686213+00:00",
- "polls_this_run": 91,
+ "last_poll_utc": "2026-12-26T15:58:17.958463+00:00",
+ "polls_this_run": 99,
  "run_started_utc": "2026-12-26T12:24:58.814567+00:00",
  "stations": 8,
  "recent_errors": [
-  "2026-12-26T13:20:14.478743+00:00 mgm 17060: <urlopen error _ssl.c:1063: The handshake operation timed out>"
+  "2026-12-26T13:20:14.478743+00:00 mgm 17060: <urlopen error _ssl.c:1063: The handshake operation timed out>",
+  "2026-12-26T15:51:55.661944+00:00 mgm 17058: <urlopen error _ssl.c:1063: The handshake operation timed out>",
+  "2026-12-26T15:52:31.443535+00:00 mgm 18402: <urlopen error _ssl.c:1063: The handshake operation timed out>",
+  "2026-12-26T15:53:01.587505+00:00 mgm 18101: <urlopen error _ssl.c:1063: The handshake operation timed out>",
+  "2026-12-26T15:53:31.758815+00:00 mgm 17061: <urlopen error _ssl.c:1063: The handshake operation timed out>",
+  "2026-12-26T15:54:01.908577+00:00 mgm 18099: <urlopen error _ssl.c:1063: The handshake operation timed out>",
+  "2026-12-26T15:54:32.056642+00:00 mgm 17060: <urlopen error _ssl.c:1063: The handshake operation timed out>",
+  "2026-12-26T15:55:02.204670+00:00 mgm 18980: <urlopen error _ssl.c:1063: The handshake operation timed out>",
+  "2026-12-26T15:55:32.352771+00:00 mgm 17814: <urlopen error _ssl.c:1063: The handshake operation timed out>"
  ]
 }
