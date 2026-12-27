@@ -1,7 +1,16 @@
 {
- "last_poll_utc": "2026-12-27T02:25:42.538410+00:00",
- "polls_this_run": 71,
+ "last_poll_utc": "2026-12-27T02:46:46.630280+00:00",
+ "polls_this_run": 81,
  "run_started_utc": "2026-12-26T23:56:41.389526+00:00",
  "stations": 8,
- "recent_errors": []
+ "recent_errors": [
+  "2026-12-27T02:27:43.675324+00:00 mgm 17058: <urlopen error [Errno 104] Connection reset by peer>",
+  "2026-12-27T02:27:43.937274+00:00 mgm 18402: <urlopen error [Errno 104] Connection reset by peer>",
+  "2026-12-27T02:27:44.711931+00:00 mgm 18101: <urlopen error [Errno 104] Connection reset by peer>",
+  "2026-12-27T02:27:48.816346+00:00 mgm 17814: <urlopen error [Errno 104] Connection reset by peer>",
+  "2026-12-27T02:29:50.899469+00:00 mgm 17058: <urlopen error [Errno 104] Connection reset by peer>",
+  "2026-12-27T02:29:51.559029+00:00 mgm 18402: <urlopen error [Errno 104] Connection reset by peer>",
+  "2026-12-27T02:29:52.320222+00:00 mgm 18101: <urlopen error [Errno 104] Connection reset by peer>",
+  "2026-12-27T02:29:55.012677+00:00 mgm 18980: <urlopen error [Errno 104] Connection reset by peer>"
+ ]
 }
