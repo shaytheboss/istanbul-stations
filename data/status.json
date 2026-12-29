@@ -1,7 +1,9 @@
 {
- "last_poll_utc": "2026-12-29T04:56:52.273758+00:00",
- "polls_this_run": 31,
+ "last_poll_utc": "2026-12-29T05:18:21.936739+00:00",
+ "polls_this_run": 41,
  "run_started_utc": "2026-12-29T03:53:05.269877+00:00",
  "stations": 8,
- "recent_errors": []
+ "recent_errors": [
+  "2026-12-29T05:01:08.674711+00:00 metar: HTTP Error 504: Gateway Time-out"
+ ]
 }
