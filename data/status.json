@@ -1,7 +1,10 @@
 {
- "last_poll_utc": "2026-12-29T12:30:31.374346+00:00",
- "polls_this_run": 81,
+ "last_poll_utc": "2026-12-29T12:52:45.207777+00:00",
+ "polls_this_run": 91,
  "run_started_utc": "2026-12-29T09:38:27.015666+00:00",
  "stations": 8,
- "recent_errors": []
+ "recent_errors": [
+  "2026-12-29T12:52:08.813576+00:00 mgm 17058: Remote end closed connection without response",
+  "2026-12-29T12:52:16.928347+00:00 mgm 17060: <urlopen error _ssl.c:1063: The handshake operation timed out>"
+ ]
 }
