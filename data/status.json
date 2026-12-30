@@ -1,10 +1,7 @@
 {
- "last_poll_utc": "2026-12-30T14:30:36.595717+00:00",
- "polls_this_run": 163,
- "run_started_utc": "2026-12-30T08:43:29.218008+00:00",
+ "last_poll_utc": "2026-12-30T14:52:30.922245+00:00",
+ "polls_this_run": 11,
+ "run_started_utc": "2026-12-30T14:30:51.714758+00:00",
  "stations": 8,
- "recent_errors": [
-  "2026-12-30T11:04:10.947116+00:00 metar: HTTP Error 502: Bad Gateway",
-  "2026-12-30T11:21:09.104113+00:00 mgm 17814: Remote end closed connection without response"
- ]
+ "recent_errors": []
 }
