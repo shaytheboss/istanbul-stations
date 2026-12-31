@@ -1,7 +1,9 @@
 {
- "last_poll_utc": "2026-12-31T08:33:49.584473+00:00",
- "polls_this_run": 21,
+ "last_poll_utc": "2026-12-31T08:55:41.593862+00:00",
+ "polls_this_run": 31,
  "run_started_utc": "2026-12-31T07:50:44.652384+00:00",
  "stations": 8,
- "recent_errors": []
+ "recent_errors": [
+  "2026-12-31T08:51:15.463115+00:00 mgm 17814: <urlopen error [Errno 104] Connection reset by peer>"
+ ]
 }
