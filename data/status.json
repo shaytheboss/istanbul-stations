@@ -1,7 +1,9 @@
 {
- "last_poll_utc": "2026-12-31T14:40:57.255327+00:00",
- "polls_this_run": 31,
+ "last_poll_utc": "2026-12-31T15:02:08.655137+00:00",
+ "polls_this_run": 41,
  "run_started_utc": "2026-12-31T13:36:56.881845+00:00",
  "stations": 8,
- "recent_errors": []
+ "recent_errors": [
+  "2026-12-31T15:00:02.462159+00:00 metar: HTTP Error 502: Bad Gateway"
+ ]
 }
